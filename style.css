@@ -60,6 +60,9 @@ body {
     background-color: #fff;
     width: 100%;
     padding-top: 7px;
+    position: sticky;
+    top: 0;
+    z-index: 5;
 }
 
 
@@ -108,4 +111,101 @@ body {
 
 .imageBig {
     aspect-ratio: 2/3;
+}
+
+.sidePC,
+.pcTopLayout {
+    display: none;
+}
+
+.section {
+    background-color: #fff;
+    width: 100%;
+    position: sticky;
+    top: 0;
+}
+
+@media(min-width:768px) {
+    .imagesgrid {
+        width: calc(100% - 40px);
+        columns: 3;
+        margin-left: 40px;
+        box-sizing: border-box;
+
+    }
+
+    .buttom_btn,
+    .top_logo_msg_align {
+        display: none;
+    }
+
+    .sidePC {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        padding-top: 20px;
+        width: 40px;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: #fff;
+        border-right: 1px solid #ddd;
+        z-index: 10;
+    }
+
+    .sidePC button svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .pintrestLogoPc {
+        fill: #e60023;
+    }
+
+    .sidePC button {
+        background-color: transparent;
+        border: none;
+    }
+
+    .pcTopLayout {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-left: 50px;
+    }
+
+    .pcTopLayout input[type="search"] {
+        width: 95%;
+        height: 25px;
+        background-color: #e9e9e9;
+        border: none;
+        border-radius: 5px;
+        padding: 0 0 0 4px;
+        outline: none;
+    }
+
+    .profileIcon {
+        background-color: #000;
+        width: 25px;
+        height: 25px;
+        border-radius: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+
+    }
+
+    .profileIcon svg {
+        width: 20px;
+        height: 20px;
+        fill: #fff;
+    }
+
+    .section {
+        margin-left: 40px;
+        width: calc(100% - 40px);
+    }
 }
