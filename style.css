@@ -61,3 +61,51 @@ body {
     width: 100%;
     padding-top: 7px;
 }
+
+
+.moreBtn {
+    background-color: transparent;
+    border: none;
+    align-self: flex-end;
+}
+
+.moreBtn svg {
+    width: 30px;
+    height: 30px;
+
+}
+
+.cardContainer {
+    display: flex;
+    flex-direction: column;
+    break-inside: avoid;
+    margin-bottom: 10px;
+
+}
+
+.imagesgrid {
+    width: 100%;
+    columns: 2;
+    column-gap: 10px;
+    padding: 10px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.imageSquare,
+.imageBig {
+    width: 100%;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.imageSquare {
+    aspect-ratio: 1/1;
+
+}
+
+.imageBig {
+    aspect-ratio: 2/3;
+}
