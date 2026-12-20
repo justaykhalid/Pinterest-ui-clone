@@ -4,7 +4,7 @@ A Pinterest-inspired image discovery interface built with **HTML, CSS, and JavaS
 
 ## Preview
 
-
+[LIVE LINK](https://justaykhalid.github.io/Pinterest-ui-clone/).
 
 ## Features
 
